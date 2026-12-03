@@ -1,0 +1,6 @@
+cd C:\AeroPlanAI
+.\venv\Scripts\python.exe -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
+
+
+cd C:\AeroPlanAI\frontend
+pnpm run dev

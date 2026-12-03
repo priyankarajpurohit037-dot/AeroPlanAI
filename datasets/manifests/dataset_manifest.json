@@ -1,0 +1,886 @@
+{
+  "version": "1.0",
+  "description": "AeroPlanAI Multi-Hazard Disaster Dataset Index",
+  "supported_classes": {
+    "0": "fire",
+    "1": "smoke",
+    "2": "flood",
+    "3": "road_accident",
+    "4": "building_damage",
+    "5": "person",
+    "6": "vehicle"
+  },
+  "splits": {
+    "train": [
+      {
+        "image_path": "../uploads/1788664764.436793_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788696434.119391_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788702698.696775_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788702706.135975_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788702739.08746_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788703080.755283_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788703101.019515_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788773661.501353_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788773716.478781_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788777272.303182_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788777353.810527_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788777366.385545_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788777438.678355_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788778423.957565_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788778440.756264_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788778755.162938_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788780789.657805_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788780799.187741_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788780882.455213_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788780894.552068_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788785925.408373_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788785934.656489_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788786139.872495_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788786147.965751_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788787826.117919_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788787840.108857_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788788540.454988_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788788554.126604_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788788908.932915_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788788916.759531_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788789196.823238_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788789232.306112_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788789240.406694_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788789800.120108_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788789847.041686_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788830449.712977_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788830643.957725_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788830853.441484_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788830875.622404_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788835173.344664_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788835181.21955_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788838198.492912_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788839321.570148_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788858000.941236_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788859241.352423_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788863928.693758_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788864095.728672_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788864150.660369_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788864610.990583_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788865204.750948_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788865210.86499_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788865579.828442_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877257.110051_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877299.829746_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877304.16134_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877307.563867_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877359.301899_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877938.164753_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788877949.952717_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788878083.665407_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788878117.414164_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788915850.04836_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788916228.645549_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788916288.145628_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788916370.425431_OIP.webp",
+        "width": 474,
+        "height": 286,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788916775.603151_1788777272.303182_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918061.896003_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918068.684118_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918190.654323_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918192.1434_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918239.418569_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918320.51926_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918355.624093_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918373.701893_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788918515.148986_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919114.545605_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919115.574888_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919256.14735_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919512.765536_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919514.235115_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919633.277937_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919649.702113_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919668.165848_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788919806.654615_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788922500.23576_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      }
+    ],
+    "val": [
+      {
+        "image_path": "../uploads/1788922676.986537_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788922706.982429_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923142.099794_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923268.405303_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923272.839365_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923292.899061_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923323.389317_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923355.640983_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923359.334176_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923360.498196_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923381.200113_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923426.638962_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923506.649653_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923608.316775_car.png",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923609.069414_fire.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923611.692252_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923650.246802_img.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923652.875453_img.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      }
+    ],
+    "test": [
+      {
+        "image_path": "../uploads/1788923655.174988_img.jpg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923657.749066_img.jpg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923660.07405_img.jpg",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923707.737466_img.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923712.3337_img.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923714.680046_img.jpg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923725.434308_img.jpg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788923727.746633_img.jpg",
+        "width": 2500,
+        "height": 2500,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788924282.609725_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788924337.899353_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788924340.913793_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788924684.50839_Flood_disaster.jpeg",
+        "width": 694,
+        "height": 392,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788924983.973975_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1788925011.458799_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1789171766.667349_webcam_snapshot.jpg",
+        "width": 1532,
+        "height": 861,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1789171831.96978_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1789566555.293345_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1789566628.602391_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      },
+      {
+        "image_path": "../uploads/1789617298.261677_Fire_disaster.jpeg",
+        "width": 1620,
+        "height": 1080,
+        "num_annotations": 0,
+        "annotations": []
+      }
+    ]
+  },
+  "class_counts": {
+    "fire": 0,
+    "smoke": 0,
+    "flood": 0,
+    "road_accident": 0,
+    "building_damage": 0,
+    "person": 0,
+    "vehicle": 0
+  },
+  "total_images": 122,
+  "total_annotations": 0
+}
